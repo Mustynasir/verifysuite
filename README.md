@@ -233,10 +233,92 @@ Development activities include:
 Individual modules may be at different stages of
 implementation and testing.
 
+
 ## Application Screenshots
 
-Sanitized application screenshots will be added to
-demonstrate the user interface and service workflows.
+The following screenshots showcase the VerifySuite
+application interface and digital service workflows.
+
+Sensitive information has been redacted for privacy.
+
+### 1. Login Interface
+
+A branded authentication interface providing access
+to the identity verification workspace.
+
+![Login](screenshots/01-login.png)
+
+### 2. User Registration
+
+Account registration interface with user information
+and password requirements.
+
+![Registration](screenshots/02-registration.png)
+
+### 3. User Dashboard
+
+Centralized workspace displaying wallet information,
+transaction summaries, service shortcuts and activity
+statistics.
+
+![Dashboard](screenshots/03-user-dashboard.png)
+
+### 4. NIN Verification
+
+Identity verification interface featuring service
+selection, pricing and request summaries.
+
+![NIN Verification](screenshots/04-nin-verification.png)
+
+### 5. BVN Verification
+
+Dedicated interface for authorized Bank Verification
+Number verification requests.
+
+![BVN Verification](screenshots/05-bvn-verification.png)
+
+### 6. Phone Number Verification
+
+Phone verification interface with slip selection
+and service pricing.
+
+![Phone Verification](screenshots/06-phone-verification.png)
+
+### 7. NIN Personalisation
+
+Tracking ID submission interface with authorization
+confirmation and request summaries.
+
+![Personalisation](screenshots/07-personalisation.png)
+
+### 8. Wallet Funding
+
+Wallet funding interface supporting virtual account
+and manual bank transfer workflows.
+
+![Wallet Funding](screenshots/08-wallet-funding.png)
+
+### 9. Transaction History
+
+Transaction management interface featuring status
+summaries, search, filtering, pagination and CSV export
+controls.
+
+![Transaction History](screenshots/10-transaction-history.png)
+
+### 10. Verification History
+
+Verification records interface featuring service
+filters, status summaries and report access controls.
+
+![Verification History](screenshots/11-verification-history.png)
+
+---
+
+Additional screenshots covering API documentation,
+service pricing and administrative modules will be
+added as the portfolio documentation is expanded.
+
 
 ## Installation
 
